@@ -3,3 +3,6 @@ https://www.az-delivery.de/products/0-96zolldisplay?variant=26462805705&utm_sour
 
 Herzfrequenz:
 https://www.amazon.de/ARCELI-Herzfrequenz-Sensormodul-MAX30102-Blutsauerstoffsensor-kompatibel/dp/B07RDJLSHY/ref=pd_vtp_h_pd_vtp_h_d_sccl_2/259-9934789-8064536?pd_rd_w=kUaoF&content-id=amzn1.sym.bc94c983-3cab-41ea-b90b-f6aa1c540f1b&pf_rd_p=bc94c983-3cab-41ea-b90b-f6aa1c540f1b&pf_rd_r=67394SFHQZTXHSRJYC0F&pd_rd_wg=AUSvq&pd_rd_r=087f8c70-9f0f-4309-941f-b3a54d6fcca7&pd_rd_i=B07RDJLSHY&psc=1
+
+Board Platine:
+https://www.elektor.de/products/arduino-nano-esp32?utm_source=billiger&utm_medium=cpc&utm_campaign=billiger-de&utm_content=Arduino%20Nano%20ESP32&msclkid=c1724f8a99b01fc04c1f27495cd41b46 
